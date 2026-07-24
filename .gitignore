@@ -11,6 +11,8 @@ node_modules/
 # Vite 빌드 결과물
 dist/
 build/
+# Vercel CLI가 만드는 로컬 프로젝트 연결 폴더 (커밋 금지)
+.vercel/
 
 # ===== 로그 =====
 *.log
@@ -40,3 +42,6 @@ trash-can/
 # ===== 기획·설계·점검 문서 =====
 # (사용자 결정에 따라 저장소에 함께 공개: PRD·DESIGN·PLAN·CLAUDE·CHECK·prd_lite·루트 로고)
 # 비밀 정보(.env 등)는 위에서 계속 제외됨.
+
+.vercel
+.env*
