@@ -37,15 +37,6 @@ trash-can/
 # 개인 로컬 설정 (공유용 settings.json 은 추적)
 .claude/settings.local.json
 
-# ===== 내부 문서 (저장소 공개 시 노출 방지) =====
-# 재경부 내부 기획·설계·점검 문서. 배포물(dist/)엔 안 들어가지만
-# 저장소 전체를 공개하면 노출되므로 커밋에서 제외한다.
-PRD.md
-prd_lite.md
-DESIGN.md
-PLAN.md
-CLAUDE.md
-CHECK.md
-# 루트의 원본 로고 — 앱은 src/assets/moef-logo.svg 사본을 사용하므로
-# 루트 파일만(맨 앞 / 로 고정) 제외한다.
-/재정경제부.svg
+# ===== 기획·설계·점검 문서 =====
+# (사용자 결정에 따라 저장소에 함께 공개: PRD·DESIGN·PLAN·CLAUDE·CHECK·prd_lite·루트 로고)
+# 비밀 정보(.env 등)는 위에서 계속 제외됨.
