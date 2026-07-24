@@ -1,0 +1,51 @@
+# ===== 비밀 정보 (절대 커밋 금지) =====
+# API 키·비밀번호 등이 담기는 환경변수 파일
+.env
+.env.*
+# 예시용 템플릿은 공유해도 되므로 예외로 추적
+!.env.example
+
+# ===== 의존성 / 빌드 결과물 =====
+# npm install 로 받는 외부 패키지 (용량 큼, 재설치 가능)
+node_modules/
+# Vite 빌드 결과물
+dist/
+build/
+
+# ===== 로그 =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== 운영체제가 만드는 파일 =====
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+# ===== 삭제 대기 폴더 (직접 확인 후 삭제할 파일 보관) =====
+trash-can/
+
+# ===== 에디터 설정 =====
+.vscode/
+.idea/
+
+# ===== bkit / Claude Code 로컬 상태 =====
+# bkit 플러그인의 실행 상태(PDCA 상태·메모리 등, 로컬 전용)
+.bkit/
+# 개인 로컬 설정 (공유용 settings.json 은 추적)
+.claude/settings.local.json
+
+# ===== 내부 문서 (저장소 공개 시 노출 방지) =====
+# 재경부 내부 기획·설계·점검 문서. 배포물(dist/)엔 안 들어가지만
+# 저장소 전체를 공개하면 노출되므로 커밋에서 제외한다.
+PRD.md
+prd_lite.md
+DESIGN.md
+PLAN.md
+CLAUDE.md
+CHECK.md
+# 루트의 원본 로고 — 앱은 src/assets/moef-logo.svg 사본을 사용하므로
+# 루트 파일만(맨 앞 / 로 고정) 제외한다.
+/재정경제부.svg
